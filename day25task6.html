@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Animal{
+            constructor(name){
+                this.name=name;
+            }
+            function1(){
+                console.log(`${this.name} is making a sound.`)
+            }
+            
+        }
+        class dog extends Animal{
+            constructor(name,type){
+                super(name);
+                this.type=type;
+            }
+            speak(){
+                super.function1();
+                
+                console.log(`The ${this.name} and its name is ${this.type} says "Woof" .`)
+            }
+        }
+
+        let x=new dog("Dog","Buddy");
+        
+        x.speak();
+    </script>
+</body>
+</html>

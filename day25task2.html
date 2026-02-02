@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class student{
+            constructor(name,marks){
+                this.name=name;
+                this.marks=marks;
+            }
+            getGrade(){
+
+                console.log(`your name is: ${this.name}`);
+
+
+
+
+                if(this.marks>=90){
+                    console.log("A");
+                }
+                else if(this.marks>=75){
+                    console.log("B");
+                }
+                else if(this.marks>=50){
+                    console.log("C");
+                }
+                else{
+                    console.log("F");
+                }
+            }
+
+        }
+
+        let s1=new student("Vishal",100);
+        let s2=new student("Angel",75);
+
+        s1.getGrade();
+        s2.getGrade();
+    </script>
+</body>
+</html>

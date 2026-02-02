@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class shape{
+            getArea(){
+                return 0;
+            }
+        }
+
+        class rectangle extends shape{
+            constructor(l,b){
+                super();
+                this.l=l;
+                this.b=b;
+            }
+            getArea(){
+                return this.l * this.b;
+            }
+
+        }
+
+        let s1=new shape();
+        let s2=new rectangle(10,20);
+
+        console.log(s1.getArea());
+        console.log(s2.getArea());
+    </script>
+</body>
+</html>

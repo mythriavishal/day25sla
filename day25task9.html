@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class vehicle{
+            constructor(brand,speed){
+                this.brand=brand;
+                this.speed=speed;
+            }
+            accelerate(value){
+
+                this.speed+=value;
+                console.log(`Your ${this.brand} is now going at ${this.speed} km/h.`);
+
+            }
+        }
+
+        class ElectricCar extends vehicle{
+            constructor(brand,speed,batteryLevel){
+                super(brand,speed);
+                this.batteryLevel=batteryLevel;
+            }
+            chargeBattery(){
+                
+                this.batteryLevel=100;
+                console.log(`battery charged to ${this.batteryLevel}`);
+            }
+        }
+
+        let c1= new ElectricCar("Mahindra Be6", "120", 95);
+
+        c1.chargeBattery();
+        c1.accelerate();
+    </script>
+</body>
+</html>

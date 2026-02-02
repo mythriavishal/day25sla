@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class bankAccount{
+            constructor(accountHolder,balance){
+                this.accountHolder=accountHolder;
+                this.balance=balance;
+            }
+            deposit(amount){
+                this.balance+=amount;
+                console.log(`You deposited: ${amount}`);
+            }
+            withdraw(amount){
+                if(amount>this.balance){
+                    console.log(`Insufficient funds`);
+                }
+                else{
+                    this.balance -= amount;
+                    console.log(`You withdrew ${amount}`);
+                }
+            }
+            checkbalance(){
+                console.log(`Your current balance is: ${this.balance}`)
+            }
+        }
+
+        let p1=new bankAccount("MythriaVishal",1000);
+
+        p1.deposit(500);
+        p1.checkbalance();
+        p1.withdraw(1400);
+        p1.checkbalance();
+        p1.withdraw(500);
+    </script>
+</body>
+</html>

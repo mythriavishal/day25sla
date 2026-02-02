@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class shoppingCart{
+            constructor(){
+                this.items=[];
+            }
+            addItems(item){
+                this.items.push(item);
+                console.log(`${item.name} added to cart`);
+
+            }
+            removeItem(itemName){
+                this.items=this.items.filter(item=>this.name!==itemName);
+                console.log(`${itemName} has been removed.`);
+            }
+            getTotalPrice(){
+                let total=this.items.reduce((sum,item)=>sum+item.price,0);
+                return total;
+            }
+        }
+
+        let t=new shoppingCart();
+
+
+        t.addItems({name:"Watch",price:3000});
+        t.addItems({name:"laptop",price:15000});
+        t.addItems({name:"phone",price:30000});
+
+        t.removeItem("Watch");
+
+        console.log("total price is : ", t.getTotalPrice());
+    </script>
+</body>
+</html>

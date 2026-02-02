@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Car{
+            constructor(brand,model,isAvailable){
+                this.brand=brand;
+                this.model=model;
+                this.isAvailable=true;
+            }
+            rentCar(){
+                this.isAvailable=false;
+                console.log(`This brand: ${this.brand} and model: ${this.model} is rented and not available.`)
+            }
+            returnCar(){
+                this.isAvailable=true;
+                console.log(`This brand: ${this.brand} and model: ${this.model} is available because its now returned.`)
+            }
+        }
+
+        let car1=new Car("Toyota","Fortuner");
+        let car2=new Car("Toyota","Fortuner");
+        let car3=new Car("Mahindra","Scorpio");
+
+
+        car1.rentCar();
+        car1.returnCar();
+        car2.rentCar();
+        car2.returnCar();
+        car3.rentCar();
+        car3.returnCar();
+    </script>
+</body>
+</html>

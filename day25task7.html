@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class employee{
+            constructor(name,salary){
+                this.name=name;
+                this.salary=salary;
+            }
+            getDetails(){
+                console.log(`Name: ${this.name} Salary: ${this.salary}`);
+            }
+        }
+        class manager extends employee{
+            constructor(name,salary,deptInfo){
+                super(name,salary);
+                this.deptInfo=deptInfo;
+            }
+            dept(){
+                super.getDetails();
+                console.log(`Department: ${this.deptInfo}`);
+            }
+        }
+
+        let p1=new manager("Vishal", 22500, "IT");
+
+        p1.dept();
+        
+    </script>
+</body>
+</html>

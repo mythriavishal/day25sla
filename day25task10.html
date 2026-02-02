@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class user{
+            constructor(username){
+                this.username=username;
+            }
+            login(){
+                console.log(`${this.username} has logged in as user.`)
+            }
+            logout(){
+                console.log(`${this.username} has logged out as user.`)
+            }
+        }
+
+        class Admin extends user{
+            constructor(username){
+                super(username);
+            }
+            login(){
+                console.log(`${this.username} has logged in as admin.`)
+            }
+            deleteUser(username){
+                console.log(`Admin ${this.username} deleted user ${username}`);
+            }
+        }
+
+
+        let admin1=new Admin("Vishal");
+        let user1=new user("vishal");
+
+
+        user1.login();
+        user1.logout();
+
+        admin1.login();
+        admin1.deleteUser("Ravi");
+    </script>
+
+</body>
+</html>
